@@ -1,3 +1,0 @@
-import Solcore.Frontend.StandardWorkspace.Command
-
-solcore_source_std
